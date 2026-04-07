@@ -1,0 +1,302 @@
+.admin-dashboard {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+.admin-dashboard h1 {
+  text-align: center;
+  color: #8B4513;
+  margin-bottom: 0.5rem;
+}
+
+.admin-chat-hint {
+  text-align: center;
+  color: #555;
+  margin-bottom: 1.5rem;
+  font-size: 0.95rem;
+}
+
+.admin-module-panel {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.module-card {
+  background: linear-gradient(180deg, #fffdfa 0%, #fff1e6 100%);
+  border: 1px solid #f3e1cf;
+  border-radius: 16px;
+  padding: 1.25rem;
+  box-shadow: 0 10px 24px rgba(0,0,0,0.06);
+  cursor: pointer;
+  transition: transform 0.25s ease, border-color 0.25s ease, background 0.25s ease;
+}
+
+.module-card:hover,
+.module-card.active {
+  transform: translateY(-3px);
+  border-color: #e0a070;
+  background: linear-gradient(180deg, #fffaf0 0%, #ffe8cc 100%);
+}
+
+.module-icon {
+  width: 46px;
+  height: 46px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #fff;
+  border-radius: 50%;
+  margin-bottom: 1rem;
+  font-size: 1.4rem;
+}
+
+.module-card h3 {
+  margin: 0 0 0.5rem;
+  color: #8B4513;
+}
+
+.module-card p {
+  margin: 0;
+  color: #5a4a3c;
+  font-size: 0.95rem;
+}
+
+.module-section {
+  display: none;
+  background: #fff8f2;
+  border: 1px solid #f3e1cf;
+  border-radius: 12px;
+  padding: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.module-section.visible {
+  display: block;
+}
+
+.factory-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+  margin-top: 1.25rem;
+}
+
+.factory-card {
+  background: white;
+  border: 1px solid #ece6dd;
+  border-radius: 16px;
+  padding: 1.25rem;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.04);
+}
+
+.factory-card h3 {
+  margin-top: 0;
+  color: #8B4513;
+}
+
+.factory-card table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 0.75rem;
+}
+
+.factory-card th,
+.factory-card td {
+  padding: 0.75rem 0.5rem;
+  border-bottom: 1px solid #f0e8de;
+  text-align: left;
+}
+
+.factory-card th {
+  color: #6f4a29;
+  font-weight: 600;
+}
+
+.wide-card {
+  grid-column: 1 / -1;
+}
+
+.section-inline-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.section-note {
+  color: #7a5b3f;
+  font-size: 0.95rem;
+}
+
+.primary-btn,
+.secondary-btn {
+  border: none;
+  border-radius: 999px;
+  padding: 0.75rem 1.25rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.primary-btn {
+  background: #8b5e34;
+  color: white;
+}
+
+.primary-btn:hover {
+  background: #a46b42;
+}
+
+.secondary-btn {
+  background: #fff3d8;
+  color: #8b5e34;
+}
+
+.secondary-btn:hover {
+  background: #ffe7c0;
+}
+
+.admin-actions {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 2rem;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.save-btn,
+.export-btn,
+.report-btn {
+  padding: 0.75rem 1.5rem;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.3s;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.save-btn {
+  background: #28a745;
+  color: white;
+}
+
+.save-btn:hover {
+  background: #218838;
+  transform: scale(1.05);
+}
+
+.export-btn {
+  background: #17a2b8;
+  color: white;
+}
+
+.export-btn:hover {
+  background: #138496;
+  transform: scale(1.05);
+}
+
+.report-btn {
+  background: #ffc107;
+  color: #212529;
+}
+
+.report-btn:hover {
+  background: #e0a800;
+  transform: scale(1.05);
+}
+
+.add-item-section {
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+  padding: 2rem;
+  margin-bottom: 2rem;
+}
+
+.add-item-section h2 {
+  color: #8B4513;
+  margin-bottom: 1rem;
+}
+
+.add-item-form {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+}
+
+.add-item-form input {
+  padding: 0.5rem;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  flex: 1;
+}
+
+.add-item-form button {
+  background-color: #28a745;
+  color: white;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.add-item-form button:hover {
+  background-color: #218838;
+}
+
+.inventory-table {
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+  padding: 2rem;
+}
+
+.inventory-table h2 {
+  color: #8B4513;
+  margin-bottom: 1rem;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th, td {
+  padding: 0.75rem;
+  text-align: left;
+  border-bottom: 1px solid #ddd;
+}
+
+th {
+  background-color: #f8f9fa;
+  font-weight: 600;
+  color: #8B4513;
+}
+
+input[type="number"] {
+  width: 80px;
+  padding: 0.25rem;
+  border: 1px solid #ddd;
+  border-radius: 3px;
+}
+
+.remove-btn {
+  background-color: #dc3545;
+  color: white;
+  border: none;
+  padding: 0.25rem 0.5rem;
+  border-radius: 3px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.remove-btn:hover {
+  background-color: #c82333;
+}

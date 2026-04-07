@@ -5,9 +5,36 @@ body {
     sans-serif;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
+  background: radial-gradient(circle at top, #fff6e5 0%, #ffe7bb 35%, #f8f2ea 100%);
+  color: #2f2f2f;
+}
+
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  background-image: radial-gradient(circle at top left, rgba(255,255,255,0.4) 0%, transparent 30%),
+    radial-gradient(circle at bottom right, rgba(255,255,255,0.3) 0%, transparent 35%);
+  pointer-events: none;
+  z-index: -1;
 }
 
 code {
   font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
     monospace;
 }
+
+* {
+  box-sizing: border-box;
+}
+
+h1, h2, h3 {
+  margin-top: 0;
+}
+
+button,
+input,
+textarea {
+  font-family: inherit;
+}
+
